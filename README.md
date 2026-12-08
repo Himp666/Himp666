@@ -27,20 +27,22 @@
 
 ## Что делаю
 
-### Scum Warden
-
-[![Scum Warden](https://github-readme-stats.vercel.app/api/pin/?username=Himp666&repo=scum-warden&hide_border=true&bg_color=1a1512&title_color=c4622a&text_color=e8dfd3&icon_color=c4622a)](https://github.com/Himp666/scum-warden)
+### [Scum Warden](https://github.com/Himp666/scum-warden)
 
 Офлайн-инструмент администратора SCUM: каталог 3081 предмета, карта с 8277 точками и телепортом,
 меню NPC, пресеты, время и погода, 247 админ-команд с автозаполнением аргументов.
 
 **Стек:** C# · WinForms · .NET 4.8 · JSON · GDI+ · немного Python.
 
-## Статистика
+<p>
+  <a href="https://github.com/Himp666/scum-warden/releases"><img alt="release" src="https://img.shields.io/github/v/release/Himp666/scum-warden?style=for-the-badge&color=4c9a2a&label=release"></a>
+  <a href="https://github.com/Himp666/scum-warden"><img alt="stars" src="https://img.shields.io/github/stars/Himp666/scum-warden?style=for-the-badge&color=c4622a&label=stars"></a>
+</p>
+
+## Активность
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Himp666&show_icons=true&hide_border=true&count_private=false&bg_color=1a1512&title_color=c4622a&text_color=e8dfd3&icon_color=c4622a" alt="статистика">
-  <img height="150" src="https://streak-stats.demolab.com?user=Himp666&hide_border=true&background=1a1512&ring=c4622a&fire=c4622a&currStreakLabel=e8dfd3&sideLabels=e8dfd3&dates=8a7a6a" alt="серия">
+  <img alt="серия" src="https://streak-stats.demolab.com?user=Himp666&hide_border=true&background=1a1512&ring=c4622a&fire=c4622a&currStreakLabel=e8dfd3&sideLabels=e8dfd3&dates=8a7a6a">
 </p>
 
 ## Ссылки
@@ -53,3 +55,49 @@
 ---
 
 <p align="center"><i>«Играю на клавиатуре как кот, но что-то получается»</i> 🐈‍⬛</p>
+
+---
+
+<details>
+<summary><b>🇬🇧 English version</b></summary>
+
+<br>
+
+<h2 align="center">Hi, I'm Roman 👋</h2>
+
+<p align="center">
+  <b>Beginner developer</b> · C# / .NET / WinForms · SCUM
+</p>
+
+<p align="center">
+  Building <a href="https://scumwarden.ru"><b>Scum Warden</b></a> — an offline admin tool for SCUM.
+</p>
+
+### About me
+
+- 🐣 Beginner developer — learning by building my own projects.
+- 🛠️ Writing **C#** (.NET Framework, WinForms); a bit of **Python** for scripts and images.
+- 🎮 I love SCUM and build the tools I was missing as an admin.
+- ⌨️ I type like a cat on a keyboard, but sometimes it works 😼
+- 🧠 Currently figuring out localization, UI, and how not to break JSON with obfuscation.
+
+### What I build
+
+**[Scum Warden](https://github.com/Himp666/scum-warden)** — an offline admin tool for SCUM:
+3081 items with icons, a 8277-point island map with teleport, NPC menu, presets, time and weather,
+and 247 admin commands with argument autocomplete.
+
+**Stack:** C# · WinForms · .NET 4.8 · JSON · GDI+ · a bit of Python.
+
+### Links
+
+- Website: [scumwarden.ru](https://scumwarden.ru)
+- Project: [Scum Warden](https://github.com/Himp666/scum-warden)
+- Community: [Lolka](https://lolka.gg/19FuuUKIO)
+- Email: ScumWardenfeedback@yandex.ru
+
+---
+
+<p align="center"><i>“I type like a cat on a keyboard, but sometimes it works.”</i> 🐈‍⬛</p>
+
+</details>
