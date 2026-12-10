@@ -12,7 +12,6 @@
   <a href="https://scumwarden.ru"><img alt="сайт" src="https://img.shields.io/badge/сайт-scumwarden.ru-c4622a?style=for-the-badge"></a>
   <a href="https://github.com/Himp666/scum-warden"><img alt="проект" src="https://img.shields.io/badge/проект-Scum%20Warden-2d231c?style=for-the-badge"></a>
   <a href="https://lolka.gg/19FuuUKIO"><img alt="сообщество" src="https://img.shields.io/badge/сообщество-Lolka-4c9a2a?style=for-the-badge"></a>
-  <img alt="просмотры" src="https://komarev.com/ghpvc/?username=Himp666&style=for-the-badge&color=c4622a">
 </p>
 
 ---
