@@ -22,7 +22,8 @@
 - 🛠️ Пишу на **C#** (.NET Framework, WinForms), по мелочи — **Python** для скриптов и картинок.
 - 🎮 Люблю SCUM и делаю для него то, чего мне не хватало как админу.
 - ⌨️ Печатаю как кот по клавиатуре, но иногда что-то получается 😼
-- 🧠 Сейчас разбираюсь с локализацией, UI и тем, как не сломать обфускацией JSON.
+- 🧹 Пилим и полируем всё, что нужно и хочется: интерфейс, карту, команды, локализацию —
+  по запросам сообщества и по совести.
 
 ## Что делаю
 
@@ -30,6 +31,8 @@
 
 Офлайн-инструмент администратора SCUM: каталог 3081 предмета, карта с 8277 точками и телепортом,
 меню NPC, пресеты, время и погода, 247 админ-команд с автозаполнением аргументов.
+Текущая версия — **1.4.1** (12.12.2026): полная локализация RU/EN, вкладка «Одежда» на 824 записи,
+новый экран загрузки, ускоренная сетка каталога.
 
 **Стек:** C# · WinForms · .NET 4.8 · JSON · GDI+ · немного Python.
 
@@ -78,13 +81,16 @@
 - 🛠️ Writing **C#** (.NET Framework, WinForms); a bit of **Python** for scripts and images.
 - 🎮 I love SCUM and build the tools I was missing as an admin.
 - ⌨️ I type like a cat on a keyboard, but sometimes it works 😼
-- 🧠 Currently figuring out localization, UI, and how not to break JSON with obfuscation.
+- 🧹 Polishing whatever needs and deserves it: UI, map, commands, localization — driven by the
+  community and by what actually annoys people.
 
 ### What I build
 
 **[Scum Warden](https://github.com/Himp666/scum-warden)** — an offline admin tool for SCUM:
 3081 items with icons, a 8277-point island map with teleport, NPC menu, presets, time and weather,
 and 247 admin commands with argument autocomplete.
+The current version is **1.4.1** (12 Dec 2026): full RU/EN localization, a Clothing tab with 824 entries,
+a new splash screen, and a faster catalog grid.
 
 **Stack:** C# · WinForms · .NET 4.8 · JSON · GDI+ · a bit of Python.
 
