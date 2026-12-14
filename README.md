@@ -1,3 +1,9 @@
+<!--
+КАК ОБНОВИТЬ ПРОФИЛЬ:
+1. Репозиторий Himp666/Himp666 → README.md → Edit.
+2. Вставь текст ниже (без этого комментария) → Commit.
+-->
+
 <h1 align="center">Привет, я Роман 👋</h1>
 
 <p align="center">
@@ -31,8 +37,10 @@
 
 Офлайн-инструмент администратора SCUM: каталог 3081 предмета, карта с 8277 точками и телепортом,
 меню NPC, пресеты, время и погода, 247 админ-команд с автозаполнением аргументов.
-Текущая версия — **1.4.1** (12.12.2026): полная локализация RU/EN, вкладка «Одежда» на 824 записи,
-новый экран загрузки, ускоренная сетка каталога.
+Текущая версия — **1.6.0** (14.12.2026): удалённое управление сервером двумя транспортами
+(SSA Bridge и Source RCON), RCON-терминал, вкладка «Журнал» и подвкладки «Файлы»/«Списки» в
+«Сервере» — весь `ServerSettings.ini` (437 ключей) с описаниями и бэкапами. Плюс полная
+локализация RU/EN, вкладка «Одежда» на 824 записи и ускоренная сетка каталога.
 
 **Стек:** C# · WinForms · .NET 4.8 · JSON · GDI+ · немного Python.
 
@@ -89,8 +97,10 @@
 **[Scum Warden](https://github.com/Himp666/scum-warden)** — an offline admin tool for SCUM:
 3081 items with icons, a 8277-point island map with teleport, NPC menu, presets, time and weather,
 and 247 admin commands with argument autocomplete.
-The current version is **1.4.1** (12 Dec 2026): full RU/EN localization, a Clothing tab with 824 entries,
-a new splash screen, and a faster catalog grid.
+The current version is **1.6.0** (14 Dec 2026): remote server control over two transports
+(SSA Bridge and Source RCON), an RCON terminal, a Journal tab, and Files/Lists sub-tabs in Server —
+the whole `ServerSettings.ini` (437 keys) with descriptions and backups. Plus full RU/EN
+localization, a Clothing tab with 824 entries and a faster catalog grid.
 
 **Stack:** C# · WinForms · .NET 4.8 · JSON · GDI+ · a bit of Python.
 
