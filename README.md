@@ -18,6 +18,7 @@
   <a href="https://scumwarden.ru"><img alt="сайт" src="https://img.shields.io/badge/сайт-scumwarden.ru-c4622a?style=for-the-badge"></a>
   <a href="https://github.com/Himp666/scum-warden"><img alt="проект" src="https://img.shields.io/badge/проект-Scum%20Warden-2d231c?style=for-the-badge"></a>
   <a href="https://lolka.gg/19FuuUKIO"><img alt="сообщество" src="https://img.shields.io/badge/сообщество-Lolka-4c9a2a?style=for-the-badge"></a>
+  <a href="https://discord.gg/E4aD5sduza"><img alt="Discord" src="https://img.shields.io/badge/сообщество-Discord-5865F2?style=for-the-badge"></a>
 </p>
 
 ---
@@ -62,6 +63,7 @@
 - Сайт: [scumwarden.ru](https://scumwarden.ru)
 - Проект: [Scum Warden](https://github.com/Himp666/scum-warden)
 - Сообщество: [Lolka](https://lolka.gg/19FuuUKIO)
+- Discord: [Scum Warden](https://discord.gg/E4aD5sduza)
 - Почта: ScumWardenfeedback@yandex.ru
 
 ---
@@ -112,6 +114,7 @@ full RU/EN localization, a Clothing tab with 824 entries and a faster catalog gr
 - Website: [scumwarden.ru](https://scumwarden.ru)
 - Project: [Scum Warden](https://github.com/Himp666/scum-warden)
 - Community: [Lolka](https://lolka.gg/19FuuUKIO)
+- Discord: [Scum Warden](https://discord.gg/E4aD5sduza)
 - Email: ScumWardenfeedback@yandex.ru
 
 ---
