@@ -35,12 +35,14 @@
 
 ### [Scum Warden](https://github.com/Himp666/scum-warden)
 
-Офлайн-инструмент администратора SCUM: каталог 3081 предмета, карта с 8277 точками и телепортом,
-меню NPC, пресеты, время и погода, 247 админ-команд с автозаполнением аргументов.
-Текущая версия — **1.6.0** (14.12.2026): удалённое управление сервером двумя транспортами
-(SSA Bridge и Source RCON), RCON-терминал, вкладка «Журнал» и подвкладки «Файлы»/«Списки» в
-«Сервере» — весь `ServerSettings.ini` (437 ключей) с описаниями и бэкапами. Плюс полная
-локализация RU/EN, вкладка «Одежда» на 824 записи и ускоренная сетка каталога.
+Офлайн-инструмент администратора SCUM: каталог 3068 предметов, карта с 8277 точками и телепортом,
+меню NPC, пресеты, время и погода, 247 админ-команд с автозаполнением аргументов и конструктор
+своих команд для модовых серверов.
+Текущая версия — **1.7.0** (20.12.2026): новый интерфейс с растягиваемым окном и «Пультом»,
+раздел «Свои команды» с отправкой в игру, RCON или SSA Bridge, векторные иконки категорий и
+обновлённый каталог (неспавнящийся спортбайк и его запчасти скрыты). Плюс всё из 1.6.0:
+удалённое управление сервером, журнал, файлы и списки сервера, полная локализация RU/EN,
+вкладка «Одежда» на 824 записи и ускоренная сетка каталога.
 
 **Стек:** C# · WinForms · .NET 4.8 · JSON · GDI+ · немного Python.
 
@@ -95,12 +97,13 @@
 ### What I build
 
 **[Scum Warden](https://github.com/Himp666/scum-warden)** — an offline admin tool for SCUM:
-3081 items with icons, a 8277-point island map with teleport, NPC menu, presets, time and weather,
-and 247 admin commands with argument autocomplete.
-The current version is **1.6.0** (14 Dec 2026): remote server control over two transports
-(SSA Bridge and Source RCON), an RCON terminal, a Journal tab, and Files/Lists sub-tabs in Server —
-the whole `ServerSettings.ini` (437 keys) with descriptions and backups. Plus full RU/EN
-localization, a Clothing tab with 824 entries and a faster catalog grid.
+3068 items, a 8277-point island map with teleport, NPC menu, presets, time and weather,
+247 admin commands with argument autocomplete, and a custom command builder for modded servers.
+The current version is **1.7.0** (20 Dec 2026): a new interface with a resizable window and the
+Dashboard, a Custom commands section that sends to the game, RCON or SSA Bridge, vector category
+icons, and a cleaned-up catalog (the non-spawning Sportbike and its parts are hidden).
+Everything from 1.6.0 is still here: remote server control, the Journal, server Files/Lists,
+full RU/EN localization, a Clothing tab with 824 entries and a faster catalog grid.
 
 **Stack:** C# · WinForms · .NET 4.8 · JSON · GDI+ · a bit of Python.
 
