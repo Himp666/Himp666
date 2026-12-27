@@ -36,14 +36,14 @@
 
 ### [Scum Warden](https://github.com/Himp666/scum-warden)
 
-Офлайн-инструмент администратора SCUM: каталог 3068 предметов, карта с 8277 точками и телепортом,
-меню NPC, пресеты, время и погода, 247 админ-команд с автозаполнением аргументов и конструктор
-своих команд для модовых серверов.
-Текущая версия — **1.7.0** (20.12.2026): новый интерфейс с растягиваемым окном и «Пультом»,
-раздел «Свои команды» с отправкой в игру, RCON или SSA Bridge, векторные иконки категорий и
-обновлённый каталог (неспавнящийся спортбайк и его запчасти скрыты). Плюс всё из 1.6.0:
-удалённое управление сервером, журнал, файлы и списки сервера, полная локализация RU/EN,
-вкладка «Одежда» на 824 записи и ускоренная сетка каталога.
+Офлайн-инструмент администратора SCUM: каталог 3070 предметов, конструктор контейнеров, карта
+с 8277 точками и телепортом, меню NPC, пресеты, время и погода, 247 админ-команд
+с автозаполнением аргументов и конструктор своих команд для модовых серверов.
+Текущая версия — **1.8.0** (27.12.2026): «Контейнеры» (474 контейнера и 2583 предмета, прогноз
+раскладки, веса и лимитов, шаблоны), честный ответ игры по SCUM.log, индикатор окна SCUM в шапке,
+русские названия предметов и подписи аргументов, «Слёзы Феникса» (3070 предметов). Плюс всё из
+1.7.0: новый интерфейс, «Свои команды» с отправкой в игру, RCON или SSA Bridge, иконки категорий,
+полная локализация RU/EN, «Одежда» на 824 записи и ускоренная сетка каталога.
 
 **Стек:** C# · WinForms · .NET 4.8 · JSON · GDI+ · немного Python.
 
@@ -99,13 +99,15 @@
 ### What I build
 
 **[Scum Warden](https://github.com/Himp666/scum-warden)** — an offline admin tool for SCUM:
-3068 items, a 8277-point island map with teleport, NPC menu, presets, time and weather,
-247 admin commands with argument autocomplete, and a custom command builder for modded servers.
-The current version is **1.7.0** (20 Dec 2026): a new interface with a resizable window and the
-Dashboard, a Custom commands section that sends to the game, RCON or SSA Bridge, vector category
-icons, and a cleaned-up catalog (the non-spawning Sportbike and its parts are hidden).
-Everything from 1.6.0 is still here: remote server control, the Journal, server Files/Lists,
-full RU/EN localization, a Clothing tab with 824 entries and a faster catalog grid.
+3070 items, a container planner, a 8277-point island map with teleport, NPC menu, presets, time and
+weather, 247 admin commands with argument autocomplete, and a custom command builder for modded
+servers.
+The current version is **1.8.0** (27 Dec 2026): Containers (474 containers and 2583 items with
+layout, weight and limit forecasts, plus named templates), honest SCUM.log feedback, a SCUM window
+indicator in the header, Russian item names and argument labels, and Phoenix Tears (3070 items).
+Everything from 1.7.0 is still here: the resizable interface, Custom commands that send to the game,
+RCON or SSA Bridge, category icons, full RU/EN localization, an 824-entry Clothing tab and a faster
+catalog grid.
 
 **Stack:** C# · WinForms · .NET 4.8 · JSON · GDI+ · a bit of Python.
 
