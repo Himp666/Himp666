@@ -4,6 +4,63 @@
 2. Вставь текст ниже (без этого комментария) → Commit.
 -->
 
+<details>
+<summary><b>🇬🇧 English version</b></summary>
+
+<br>
+
+<h2 align="center">Hi, I'm Roman 👋</h2>
+
+<p align="center">
+  <b>Beginner developer</b> · C# / .NET / WinForms · SCUM
+</p>
+
+<p align="center">
+  Building <a href="https://scumwarden.ru"><b>Scum Warden</b></a> — an offline admin tool for SCUM.
+</p>
+
+### About me
+
+- 🐣 Beginner developer — learning by building my own projects.
+- 🛠️ Writing **C#** (.NET Framework, WinForms); a bit of **Python** for scripts and images.
+- 🎮 I love SCUM and build the tools I was missing as an admin.
+- ⌨️ I type like a cat on a keyboard, but sometimes it works 😼
+- 🧹 Polishing whatever needs and deserves it: UI, map, commands, localization — driven by the
+  community and by what actually annoys people.
+
+### What I build
+
+**[Scum Warden](https://github.com/Himp666/scum-warden)** — an offline admin tool for SCUM:
+3070 items, a container planner, a 8277-point island map with teleport, NPC menu, presets, time and
+weather, 247 admin commands with argument autocomplete, and a custom command builder for modded
+servers.
+The current version is **1.8.1** (27 Dec 2026): a skills hotfix — `#SetSkillLevel` in the Russian
+SCUM build now receives exact Russian skill names (the English UI sends English names; if the
+command behaves differently in your game, please report it via the in-app feedback form). Everything
+from 1.8.0 is here: Containers (474 containers and 2583 items with layout, weight and limit
+forecasts, plus named templates), honest SCUM.log feedback, a SCUM window indicator in the header,
+Russian item names and argument labels, and Phoenix Tears (3070 items). Everything from 1.7.0 is
+still here: the resizable interface, Custom commands that send to the game, RCON or SSA Bridge,
+category icons, full RU/EN localization, an 824-entry Clothing tab and a faster catalog grid.
+
+**Stack:** C# · WinForms · .NET 4.8 · JSON · GDI+ · a bit of Python.
+
+### Links
+
+- Website: [scumwarden.ru](https://scumwarden.ru)
+- Project: [Scum Warden](https://github.com/Himp666/scum-warden)
+- Community: [Lolka](https://lolka.gg/19FuuUKIO)
+- Discord: [Scum Warden](https://discord.gg/E4aD5sduza)
+- Email: ScumWardenfeedback@yandex.ru
+
+---
+
+<p align="center"><i>“I type like a cat on a keyboard, but sometimes it works.”</i> 🐈‍⬛</p>
+
+</details>
+
+---
+
 <h1 align="center">Привет, я Роман 👋</h1>
 
 <p align="center">
@@ -72,60 +129,3 @@ SCUM теперь получает точные русские названия 
 ---
 
 <p align="center"><i>«Играю на клавиатуре как кот, но что-то получается»</i> 🐈‍⬛</p>
-
----
-
-<details>
-<summary><b>🇬🇧 English version</b></summary>
-
-<br>
-
-<h2 align="center">Hi, I'm Roman 👋</h2>
-
-<p align="center">
-  <b>Beginner developer</b> · C# / .NET / WinForms · SCUM
-</p>
-
-<p align="center">
-  Building <a href="https://scumwarden.ru"><b>Scum Warden</b></a> — an offline admin tool for SCUM.
-</p>
-
-### About me
-
-- 🐣 Beginner developer — learning by building my own projects.
-- 🛠️ Writing **C#** (.NET Framework, WinForms); a bit of **Python** for scripts and images.
-- 🎮 I love SCUM and build the tools I was missing as an admin.
-- ⌨️ I type like a cat on a keyboard, but sometimes it works 😼
-- 🧹 Polishing whatever needs and deserves it: UI, map, commands, localization — driven by the
-  community and by what actually annoys people.
-
-### What I build
-
-**[Scum Warden](https://github.com/Himp666/scum-warden)** — an offline admin tool for SCUM:
-3070 items, a container planner, a 8277-point island map with teleport, NPC menu, presets, time and
-weather, 247 admin commands with argument autocomplete, and a custom command builder for modded
-servers.
-The current version is **1.8.1** (27 Dec 2026): a skills hotfix — `#SetSkillLevel` in the Russian
-SCUM build now receives exact Russian skill names (the English UI sends English names; if the
-command behaves differently in your game, please report it via the in-app feedback form). Everything
-from 1.8.0 is here: Containers (474 containers and 2583 items with layout, weight and limit
-forecasts, plus named templates), honest SCUM.log feedback, a SCUM window indicator in the header,
-Russian item names and argument labels, and Phoenix Tears (3070 items). Everything from 1.7.0 is
-still here: the resizable interface, Custom commands that send to the game, RCON or SSA Bridge,
-category icons, full RU/EN localization, an 824-entry Clothing tab and a faster catalog grid.
-
-**Stack:** C# · WinForms · .NET 4.8 · JSON · GDI+ · a bit of Python.
-
-### Links
-
-- Website: [scumwarden.ru](https://scumwarden.ru)
-- Project: [Scum Warden](https://github.com/Himp666/scum-warden)
-- Community: [Lolka](https://lolka.gg/19FuuUKIO)
-- Discord: [Scum Warden](https://discord.gg/E4aD5sduza)
-- Email: ScumWardenfeedback@yandex.ru
-
----
-
-<p align="center"><i>“I type like a cat on a keyboard, but sometimes it works.”</i> 🐈‍⬛</p>
-
-</details>
