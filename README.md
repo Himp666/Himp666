@@ -39,11 +39,14 @@
 Офлайн-инструмент администратора SCUM: каталог 3070 предметов, конструктор контейнеров, карта
 с 8277 точками и телепортом, меню NPC, пресеты, время и погода, 247 админ-команд
 с автозаполнением аргументов и конструктор своих команд для модовых серверов.
-Текущая версия — **1.8.0** (27.12.2026): «Контейнеры» (474 контейнера и 2583 предмета, прогноз
-раскладки, веса и лимитов, шаблоны), честный ответ игры по SCUM.log, индикатор окна SCUM в шапке,
-русские названия предметов и подписи аргументов, «Слёзы Феникса» (3070 предметов). Плюс всё из
-1.7.0: новый интерфейс, «Свои команды» с отправкой в игру, RCON или SSA Bridge, иконки категорий,
-полная локализация RU/EN, «Одежда» на 824 записи и ускоренная сетка каталога.
+Текущая версия — **1.8.1** (27.12.2026): хотфикс навыков — `#SetSkillLevel` в русской версии
+SCUM теперь получает точные русские названия навыков (в EN-интерфейсе отправляются английские;
+если в вашей игре команда работает иначе — напишите через форму обратной связи). Плюс всё из
+1.8.0: «Контейнеры» (474 контейнера и 2583 предмета, прогноз раскладки, веса и лимитов,
+шаблоны), честный ответ игры по SCUM.log, индикатор окна SCUM в шапке, русские названия
+предметов и подписи аргументов, «Слёзы Феникса» (3070 предметов). Всё из 1.7.0 на месте: новый
+интерфейс, «Свои команды» с отправкой в игру, RCON или SSA Bridge, иконки категорий, полная
+локализация RU/EN, «Одежда» на 824 записи и ускоренная сетка каталога.
 
 **Стек:** C# · WinForms · .NET 4.8 · JSON · GDI+ · немного Python.
 
@@ -102,12 +105,14 @@
 3070 items, a container planner, a 8277-point island map with teleport, NPC menu, presets, time and
 weather, 247 admin commands with argument autocomplete, and a custom command builder for modded
 servers.
-The current version is **1.8.0** (27 Dec 2026): Containers (474 containers and 2583 items with
-layout, weight and limit forecasts, plus named templates), honest SCUM.log feedback, a SCUM window
-indicator in the header, Russian item names and argument labels, and Phoenix Tears (3070 items).
-Everything from 1.7.0 is still here: the resizable interface, Custom commands that send to the game,
-RCON or SSA Bridge, category icons, full RU/EN localization, an 824-entry Clothing tab and a faster
-catalog grid.
+The current version is **1.8.1** (27 Dec 2026): a skills hotfix — `#SetSkillLevel` in the Russian
+SCUM build now receives exact Russian skill names (the English UI sends English names; if the
+command behaves differently in your game, please report it via the in-app feedback form). Everything
+from 1.8.0 is here: Containers (474 containers and 2583 items with layout, weight and limit
+forecasts, plus named templates), honest SCUM.log feedback, a SCUM window indicator in the header,
+Russian item names and argument labels, and Phoenix Tears (3070 items). Everything from 1.7.0 is
+still here: the resizable interface, Custom commands that send to the game, RCON or SSA Bridge,
+category icons, full RU/EN localization, an 824-entry Clothing tab and a faster catalog grid.
 
 **Stack:** C# · WinForms · .NET 4.8 · JSON · GDI+ · a bit of Python.
 
